@@ -1,0 +1,38 @@
+{
+  "name": "@directed-games/ax",
+  "version": "1.0.0",
+  "description": "Directed AX (Agentic Experience) — Open-source protocol, AX.md standard, 12-tool MCP client with opt-in consent & privacy scrubbing, and self-hostable AX knowledge server.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/directed-games/directed-ax.git"
+  },
+  "homepage": "https://directedgames.com/ax/",
+  "bin": {
+    "directed-ax": "./src/mcp-server.mjs",
+    "directed-ax-server": "./src/ax-server.mjs"
+  },
+  "exports": {
+    ".": "./src/mcp-server.mjs",
+    "./server": "./src/ax-server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/mcp-server.mjs",
+    "serve": "node src/ax-server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "ax",
+    "agentic-experience",
+    "mcp",
+    "ai-agents",
+    "open-source",
+    "game-dev",
+    "knowledge-registry",
+    "directed-games"
+  ]
+}
